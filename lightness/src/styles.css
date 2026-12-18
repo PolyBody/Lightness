@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101923;
+  color: #e8edf5;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at top, #1d3b59 0%, transparent 55%),
+    #101923;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px;
+  background: #192633;
+  border: 1px solid #30465b;
+  border-radius: 12px;
+  box-shadow: 0 20px 70px #0008;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-align: center;
+  color: #fff;
+}
+
+.logo span {
+  color: #66c0f4;
+}
+
+.subtitle {
+  text-align: center;
+  color: #91a6b8;
+  margin-bottom: 30px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #243748;
+  color: #a9bac9;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #397ca8;
+  color: white;
+}
+
+label {
+  display: block;
+  margin: 16px 0 8px;
+  color: #b8c9d8;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #344b60;
+  border-radius: 6px;
+  background: #101923;
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  border-color: #66c0f4;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 26px;
+  padding: 14px;
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #2878a9, #4a9bd0);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit:disabled {
+  opacity: 0.6;
+}
+
+#message {
+  min-height: 20px;
+  color: #8fcdf5;
+  font-size: 13px;
+}
